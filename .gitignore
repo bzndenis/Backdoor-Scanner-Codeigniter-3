@@ -16,3 +16,12 @@ application/logs/*
 !application/logs/index.html
 !application/logs/.htaccess
 /vendor/
+
+# temporary scan uploads & local env
+uploads/*
+!uploads/index.html
+!uploads/.htaccess
+!uploads/.gitkeep
+.env
+.DS_Store
+Thumbs.db
